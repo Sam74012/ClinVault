@@ -91,7 +91,7 @@
   "ephemeral_key_used": true,
   "research_question_result": {
     "qualifying_patients": 66,
-    "elapsed_ms": 52.87
+    "elapsed_ms": 46.55
   },
   "reconciliation_ok": true
 }

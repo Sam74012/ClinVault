@@ -149,12 +149,22 @@ with tab_overview:
                 st.info("Run the pipeline to generate `research_result.json`.")
         with col_r:
             st.subheader("Pipeline Status")
-            st.success("Reconciliation Passed") if audit.get("reconciliation_ok") else st.error("Reconciliation Failed")
-            if temporal:
-                st.success("Date-Shift Invariant") if temporal.get("date_shift_invariant") else st.error("Shift Check Failed")
-            if pii_check:
-                st.success("PII Leak Check Passed") if pii_check.get("passed") else st.error("PII Check Failed")
+            if audit.get("reconciliation_ok"):
+                st.success("Reconciliation Passed")
+            else:
+                st.error("Reconciliation Failed")
 
+            if temporal:
+                if temporal.get("date_shift_invariant"):
+                    st.success("Date-Shift Invariant")
+                else:
+                    st.error("Shift Check Failed")
+
+            if pii_check:
+                if pii_check.get("passed"):
+                    st.success("PII Leak Check Passed")
+                else:
+                    st.error("PII Check Failed")
         st.subheader("Per-File Record Summary")
         rows = []
         for fname in ("patients.csv", "conditions.csv", "medications.csv", "observations.csv"):

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "forbidden_columns_found": {},
+  "tokens_sampled": 990,
+  "leaked_in_reports": [],
+  "leaked_in_db": []
+}

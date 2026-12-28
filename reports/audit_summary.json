@@ -1,0 +1,97 @@
+{
+  "raw_counts": {
+    "patients.csv": 3539,
+    "conditions.csv": 35874,
+    "medications.csv": 371210,
+    "observations.csv": 1480409
+  },
+  "accepted_counts": {
+    "patients.csv": 3539,
+    "conditions.csv": 35874,
+    "medications.csv": 371140,
+    "observations.csv": 1479160
+  },
+  "rejected_counts": {
+    "patients.csv": 0,
+    "conditions.csv": 0,
+    "medications.csv": 70,
+    "observations.csv": 1249
+  },
+  "duplicate_counts": {
+    "patients.csv": 0,
+    "conditions.csv": 0,
+    "medications.csv": 0,
+    "observations.csv": 1249
+  },
+  "invalid_date_counts": {
+    "patients.csv": 0,
+    "conditions.csv": 0,
+    "medications.csv": 70,
+    "observations.csv": 0
+  },
+  "unknown_patient_counts": {
+    "patients.csv": 0,
+    "conditions.csv": 0,
+    "medications.csv": 0,
+    "observations.csv": 0
+  },
+  "unit_issue_counts": {
+    "patients.csv": 0,
+    "conditions.csv": 0,
+    "medications.csv": 0,
+    "observations.csv": 0
+  },
+  "rejection_reasons_by_file": {
+    "patients.csv": {},
+    "conditions.csv": {},
+    "medications.csv": {
+      "IMPOSSIBLE_DATE_ORDER": 70
+    },
+    "observations.csv": {
+      "DUPLICATE_ROW": 1249
+    }
+  },
+  "missing_counts_raw": {
+    "patients.csv": {
+      "DEATHDATE": 2000,
+      "DRIVERS": 55,
+      "PASSPORT": 104,
+      "PREFIX": 60,
+      "SUFFIX": 3477,
+      "MAIDEN": 2424,
+      "MARITAL": 292,
+      "ZIP": 1660
+    },
+    "conditions.csv": {
+      "STOP": 22007
+    },
+    "medications.csv": {
+      "STOP": 11819,
+      "REASONCODE": 83270,
+      "REASONDESCRIPTION": 83270
+    },
+    "observations.csv": {
+      "UNITS": 51831,
+      "ENCOUNTER": 69531
+    }
+  },
+  "normalization": {
+    "rxnorm_mapped_rows": 70477,
+    "explicit_name_mapped_rows": 0,
+    "hba1c_converted_from_ifcc": 0,
+    "hba1c_total_percent_rows": 31233,
+    "metformin_distinct_patients": 215
+  },
+  "date_shifting": {
+    "patients_shifted": 3539,
+    "min_offset_days": -365,
+    "max_offset_days": 365,
+    "zero_offset_count": 0
+  },
+  "ephemeral_key_used": true,
+  "research_question_result": {
+    "qualifying_patients": 66,
+    "elapsed_ms": 52.87
+  },
+  "reconciliation_ok": true
+}

@@ -1,0 +1,7 @@
+{
+  "question": "How many patients aged 18 or over when they started metformin, with type 2 diabetes (SNOMED 44054006), had at least one HbA1c (LOINC 4548-4) > 5.7% after their first metformin calendar date?",
+  "count_before_shift": 66,
+  "count_after_shift": 66,
+  "date_shift_invariant": true,
+  "elapsed_ms": 52.87
+}

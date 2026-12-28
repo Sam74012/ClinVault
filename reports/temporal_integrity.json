@@ -1,0 +1,21 @@
+{
+  "records_examined": 1889713,
+  "total_hard_violations": 0,
+  "total_flagged_post_death": 2222,
+  "violations_by_type": {
+    "patients_death_before_birth": 0,
+    "conditions_stop_before_start": 0,
+    "medications_stop_before_start": 0,
+    "medications_start_before_birth": 0,
+    "observations_before_birth": 0,
+    "conditions_after_death_flagged": 0,
+    "medications_after_death_flagged": 141,
+    "observations_after_death_flagged": 2081
+  },
+  "shift_delta_mismatches": 0,
+  "age_invariance_mismatches": 0,
+  "inconsistent_patient_shifts": 0,
+  "count_before_shift": 66,
+  "count_after_shift": 66,
+  "date_shift_invariant": true
+}

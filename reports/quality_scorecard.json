@@ -1,0 +1,111 @@
+{
+  "methodology": {
+    "weights": {
+      "completeness": 0.35,
+      "referential_integrity": 0.25,
+      "uniqueness": 0.15,
+      "date_validity": 0.15,
+      "unit_consistency": 0.1
+    },
+    "required_non_null_fields_checked": {
+      "patients.csv": [
+        "Id",
+        "BIRTHDATE"
+      ],
+      "conditions.csv": [
+        "START",
+        "PATIENT",
+        "CODE",
+        "DESCRIPTION"
+      ],
+      "medications.csv": [
+        "START",
+        "PATIENT",
+        "CODE",
+        "DESCRIPTION"
+      ],
+      "observations.csv": [
+        "DATE",
+        "PATIENT",
+        "CODE",
+        "DESCRIPTION",
+        "VALUE",
+        "UNITS",
+        "TYPE"
+      ]
+    },
+    "note": "Composite score = 100 * sum(weight_i * ratio_i). Optional STOP/DEATHDATE blanks are excluded from missingness penalty. For observations.csv, overall completeness (0.994998~99.50%) reflects 51,831 TYPE='text' rows with expected blank UNITS, whereas 100% of TYPE='numeric' rows have populated units."
+  },
+  "datasets": {
+    "patients.csv": {
+      "total_rows": 3539,
+      "accepted_rows": 3539,
+      "rejected_rows": 0,
+      "completeness_ratio": 1.0,
+      "duplicate_rate": 0.0,
+      "invalid_date_count": 0,
+      "unknown_patient_count": 0,
+      "unit_issue_count": 0,
+      "unit_consistency_ratio": 1.0,
+      "missing_by_column": {
+        "DEATHDATE": 2000,
+        "DRIVERS": 55,
+        "PASSPORT": 104,
+        "PREFIX": 60,
+        "SUFFIX": 3477,
+        "MAIDEN": 2424,
+        "MARITAL": 292,
+        "ZIP": 1660
+      },
+      "composite_score_100": 100.0
+    },
+    "conditions.csv": {
+      "total_rows": 35874,
+      "accepted_rows": 35874,
+      "rejected_rows": 0,
+      "completeness_ratio": 1.0,
+      "duplicate_rate": 0.0,
+      "invalid_date_count": 0,
+      "unknown_patient_count": 0,
+      "unit_issue_count": 0,
+      "unit_consistency_ratio": 1.0,
+      "missing_by_column": {
+        "STOP": 22007
+      },
+      "composite_score_100": 100.0
+    },
+    "medications.csv": {
+      "total_rows": 371210,
+      "accepted_rows": 371140,
+      "rejected_rows": 70,
+      "completeness_ratio": 1.0,
+      "duplicate_rate": 0.0,
+      "invalid_date_count": 70,
+      "unknown_patient_count": 0,
+      "unit_issue_count": 0,
+      "unit_consistency_ratio": 1.0,
+      "missing_by_column": {
+        "STOP": 11819,
+        "REASONCODE": 83270,
+        "REASONDESCRIPTION": 83270
+      },
+      "composite_score_100": 100.0
+    },
+    "observations.csv": {
+      "total_rows": 1480409,
+      "accepted_rows": 1479160,
+      "rejected_rows": 1249,
+      "completeness_ratio": 0.994998,
+      "duplicate_rate": 0.000844,
+      "invalid_date_count": 0,
+      "unknown_patient_count": 0,
+      "unit_issue_count": 0,
+      "unit_consistency_ratio": 1.0,
+      "missing_by_column": {
+        "UNITS": 51831,
+        "ENCOUNTER": 69531
+      },
+      "composite_score_100": 99.81
+    }
+  }
+}

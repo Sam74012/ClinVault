@@ -1,0 +1,82 @@
+{
+  "generated_at_utc": "2026-12-28T07:33:30.013898+00:00",
+  "total_recorded": 12,
+  "passed": 12,
+  "failed": 0,
+  "skipped": 0,
+  "exit_status": 0,
+  "results": [
+    {
+      "test": "tests/test_attacks.py::test_bad_inputs_quarantined_and_excluded",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 655.41
+    },
+    {
+      "test": "tests/test_attacks.py::test_guard_small_cell_complement_and_venn_attacks",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 134.83
+    },
+    {
+      "test": "tests/test_attacks.py::test_api_blocks_small_cell_differencing_and_injection",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 1300.7
+    },
+    {
+      "test": "tests/test_ingestion.py::test_missing_directory_fails_gracefully",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 44.6
+    },
+    {
+      "test": "tests/test_ingestion.py::test_missing_csv_file_detected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 55.57
+    },
+    {
+      "test": "tests/test_ingestion.py::test_missing_required_column_detected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 173.64
+    },
+    {
+      "test": "tests/test_normalization.py::test_ifcc_hba1c_conversion_formula",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 0.67
+    },
+    {
+      "test": "tests/test_normalization.py::test_drug_normalization_and_ifcc_in_pipeline",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 785.35
+    },
+    {
+      "test": "tests/test_privacy.py::test_hmac_determinism_and_key_separation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 0.33
+    },
+    {
+      "test": "tests/test_privacy.py::test_no_pii_and_consistent_shift_across_tables",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 768.96
+    },
+    {
+      "test": "tests/test_research_query.py::test_all_research_query_boundary_cases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 837.33
+    },
+    {
+      "test": "tests/test_temporal_integrity.py::test_stop_before_start_quarantined_and_flagged_in_scorecard",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_ms": 637.18
+    }
+  ]
+}

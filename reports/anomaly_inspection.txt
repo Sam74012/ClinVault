@@ -1,0 +1,81 @@
+=== CLINVAULT ANOMALY INSPECTION ===
+Generated: 2026-12-28T07:24:58.610290+00:00
+
+--- blank_units_by_type ---
+  TYPE    | n       | blank_units
+  --------+---------+------------
+  numeric | 1372101 | 0          
+  text    | 108308  | 51831      
+
+--- blank_unit_numeric_observations ---
+  (no rows)
+
+--- duplicate_observations_by_code ---
+  CODE    | DESCRIPTION                                                   | dup_rows
+  --------+---------------------------------------------------------------+---------
+  2947-0  | Sodium                                                        | 177     
+  2069-3  | Chloride                                                      | 177     
+  6299-2  | Urea Nitrogen                                                 | 177     
+  6298-4  | Potassium                                                     | 177     
+  49765-1 | Calcium                                                       | 177     
+  2339-0  | Glucose                                                       | 177     
+  20565-8 | Carbon Dioxide                                                | 177     
+  38483-4 | Creatinine                                                    | 8       
+  4548-4  | Hemoglobin A1c/Hemoglobin.total in Blood                      | 1       
+  72514-3 | Pain severity - 0-10 verbal numeric rating [Score] - Reported | 1       
+
+--- medications_stop_before_start ---
+  CODE   | DESCRIPTION                                                                                    | n 
+  -------+------------------------------------------------------------------------------------------------+---
+  897718 | Verapamil Hydrochloride 40 MG                                                                  | 14
+  197604 | Digoxin 0.125 MG Oral Tablet                                                                   | 14
+  855332 | Warfarin Sodium 5 MG Oral Tablet                                                               | 14
+  197361 | Amlodipine 5 MG Oral Tablet                                                                    | 7 
+  705129 | Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray                                                      | 5 
+  312961 | Simvastatin 20 MG Oral Tablet                                                                  | 4 
+  309362 | Clopidogrel 75 MG Oral Tablet                                                                  | 4 
+  314076 | lisinopril 10 MG Oral Tablet                                                                   | 3 
+  308136 | amLODIPine 2.5 MG Oral Tablet                                                                  | 3 
+  896209 | 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler | 1 
+
+--- post_death_medications ---
+  CODE    | DESCRIPTION                                                                                    | n  | max_days_after
+  --------+------------------------------------------------------------------------------------------------+----+---------------
+  1804799 | Alteplase 100 MG Injection                                                                     | 33 | 1             
+  309362  | Clopidogrel 75 MG Oral Tablet                                                                  | 26 | 1             
+  833036  | Captopril 25 MG Oral Tablet                                                                    | 23 | 1             
+  259255  | Atorvastatin 80 MG Oral Tablet                                                                 | 14 | 1             
+  1660014 | 1 ML Epinephrine 1 MG/ML Injection                                                             | 8  | 1             
+  1190795 | Atropine Sulfate 1 MG/ML Injectable Solution                                                   | 8  | 1             
+  834357  | 3 ML Amiodarone hydrocholoride 50 MG/ML Prefilled Syringe                                      | 7  | 1             
+  896209  | 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler | 5  | 1             
+  314076  | lisinopril 10 MG Oral Tablet                                                                   | 4  | 1             
+  310798  | Hydrochlorothiazide 25 MG Oral Tablet                                                          | 3  | 1             
+
+--- post_death_observations ---
+  CODE     | DESCRIPTION                                       | n    | max_days_after
+  ---------+---------------------------------------------------+------+---------------
+  69453-9  | Cause of Death [US Standard Certificate of Death] | 1502 | 15            
+  QALY     | QALY                                              | 175  | 319           
+  DALY     | DALY                                              | 175  | 319           
+  QOLS     | QOLS                                              | 175  | 319           
+  29303009 | Electrocardiographic procedure                    | 16   | 1             
+  19926-5  | FEV1/FVC                                          | 5    | 1             
+  2085-9   | High Density Lipoprotein Cholesterol              | 2    | 1             
+  2571-8   | Triglycerides                                     | 2    | 1             
+  18262-6  | Low Density Lipoprotein Cholesterol               | 2    | 1             
+  2093-3   | Total Cholesterol                                 | 2    | 1             
+
+--- other_diabetes_medications ---
+  CODE    | DESCRIPTION                                                                                          | n     | patients
+  --------+------------------------------------------------------------------------------------------------------+-------+---------
+  106892  | insulin human  isophane 70 UNT/ML / Regular Insulin  Human 30 UNT/ML Injectable Suspension [Humulin] | 42284 | 232     
+  860975  | 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet                                    | 28065 | 215     
+  865098  | Insulin Lispro 100 UNT/ML Injectable Solution [Humalog]                                              | 73    | 1       
+  897122  | 3 ML liraglutide 6 MG/ML Pen Injector                                                                | 54    | 2       
+  1373463 | canagliflozin 100 MG Oral Tablet                                                                     | 1     | 1       
+
+--- research_answer_impact_check ---
+  met_bad_order_rows | met_post_death_rows | hba1c_post_death_rows | answer_excluding_post_death_hb
+  -------------------+---------------------+-----------------------+-------------------------------
+  0                  | 1                   | 0                     | 66                            

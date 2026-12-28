@@ -1,0 +1,287 @@
+{
+  "generated_at_utc": "2026-12-28T07:24:58.610290+00:00",
+  "data_dir": "data\\raw",
+  "sections": {
+    "blank_units_by_type": [
+      {
+        "TYPE": "numeric",
+        "n": 1372101,
+        "blank_units": 0
+      },
+      {
+        "TYPE": "text",
+        "n": 108308,
+        "blank_units": 51831
+      }
+    ],
+    "blank_unit_numeric_observations": [],
+    "duplicate_observations_by_code": [
+      {
+        "CODE": "2947-0",
+        "DESCRIPTION": "Sodium",
+        "dup_rows": 177
+      },
+      {
+        "CODE": "2069-3",
+        "DESCRIPTION": "Chloride",
+        "dup_rows": 177
+      },
+      {
+        "CODE": "6299-2",
+        "DESCRIPTION": "Urea Nitrogen",
+        "dup_rows": 177
+      },
+      {
+        "CODE": "6298-4",
+        "DESCRIPTION": "Potassium",
+        "dup_rows": 177
+      },
+      {
+        "CODE": "49765-1",
+        "DESCRIPTION": "Calcium",
+        "dup_rows": 177
+      },
+      {
+        "CODE": "2339-0",
+        "DESCRIPTION": "Glucose",
+        "dup_rows": 177
+      },
+      {
+        "CODE": "20565-8",
+        "DESCRIPTION": "Carbon Dioxide",
+        "dup_rows": 177
+      },
+      {
+        "CODE": "38483-4",
+        "DESCRIPTION": "Creatinine",
+        "dup_rows": 8
+      },
+      {
+        "CODE": "4548-4",
+        "DESCRIPTION": "Hemoglobin A1c/Hemoglobin.total in Blood",
+        "dup_rows": 1
+      },
+      {
+        "CODE": "72514-3",
+        "DESCRIPTION": "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "dup_rows": 1
+      }
+    ],
+    "medications_stop_before_start": [
+      {
+        "CODE": "897718",
+        "DESCRIPTION": "Verapamil Hydrochloride 40 MG",
+        "n": 14
+      },
+      {
+        "CODE": "197604",
+        "DESCRIPTION": "Digoxin 0.125 MG Oral Tablet",
+        "n": 14
+      },
+      {
+        "CODE": "855332",
+        "DESCRIPTION": "Warfarin Sodium 5 MG Oral Tablet",
+        "n": 14
+      },
+      {
+        "CODE": "197361",
+        "DESCRIPTION": "Amlodipine 5 MG Oral Tablet",
+        "n": 7
+      },
+      {
+        "CODE": "705129",
+        "DESCRIPTION": "Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray",
+        "n": 5
+      },
+      {
+        "CODE": "312961",
+        "DESCRIPTION": "Simvastatin 20 MG Oral Tablet",
+        "n": 4
+      },
+      {
+        "CODE": "309362",
+        "DESCRIPTION": "Clopidogrel 75 MG Oral Tablet",
+        "n": 4
+      },
+      {
+        "CODE": "314076",
+        "DESCRIPTION": "lisinopril 10 MG Oral Tablet",
+        "n": 3
+      },
+      {
+        "CODE": "308136",
+        "DESCRIPTION": "amLODIPine 2.5 MG Oral Tablet",
+        "n": 3
+      },
+      {
+        "CODE": "896209",
+        "DESCRIPTION": "60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler",
+        "n": 1
+      }
+    ],
+    "post_death_medications": [
+      {
+        "CODE": "1804799",
+        "DESCRIPTION": "Alteplase 100 MG Injection",
+        "n": 33,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "309362",
+        "DESCRIPTION": "Clopidogrel 75 MG Oral Tablet",
+        "n": 26,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "833036",
+        "DESCRIPTION": "Captopril 25 MG Oral Tablet",
+        "n": 23,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "259255",
+        "DESCRIPTION": "Atorvastatin 80 MG Oral Tablet",
+        "n": 14,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "1660014",
+        "DESCRIPTION": "1 ML Epinephrine 1 MG/ML Injection",
+        "n": 8,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "1190795",
+        "DESCRIPTION": "Atropine Sulfate 1 MG/ML Injectable Solution",
+        "n": 8,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "834357",
+        "DESCRIPTION": "3 ML Amiodarone hydrocholoride 50 MG/ML Prefilled Syringe",
+        "n": 7,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "896209",
+        "DESCRIPTION": "60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler",
+        "n": 5,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "314076",
+        "DESCRIPTION": "lisinopril 10 MG Oral Tablet",
+        "n": 4,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "310798",
+        "DESCRIPTION": "Hydrochlorothiazide 25 MG Oral Tablet",
+        "n": 3,
+        "max_days_after": 1
+      }
+    ],
+    "post_death_observations": [
+      {
+        "CODE": "69453-9",
+        "DESCRIPTION": "Cause of Death [US Standard Certificate of Death]",
+        "n": 1502,
+        "max_days_after": 15
+      },
+      {
+        "CODE": "QALY",
+        "DESCRIPTION": "QALY",
+        "n": 175,
+        "max_days_after": 319
+      },
+      {
+        "CODE": "DALY",
+        "DESCRIPTION": "DALY",
+        "n": 175,
+        "max_days_after": 319
+      },
+      {
+        "CODE": "QOLS",
+        "DESCRIPTION": "QOLS",
+        "n": 175,
+        "max_days_after": 319
+      },
+      {
+        "CODE": "29303009",
+        "DESCRIPTION": "Electrocardiographic procedure",
+        "n": 16,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "19926-5",
+        "DESCRIPTION": "FEV1/FVC",
+        "n": 5,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "2085-9",
+        "DESCRIPTION": "High Density Lipoprotein Cholesterol",
+        "n": 2,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "2571-8",
+        "DESCRIPTION": "Triglycerides",
+        "n": 2,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "18262-6",
+        "DESCRIPTION": "Low Density Lipoprotein Cholesterol",
+        "n": 2,
+        "max_days_after": 1
+      },
+      {
+        "CODE": "2093-3",
+        "DESCRIPTION": "Total Cholesterol",
+        "n": 2,
+        "max_days_after": 1
+      }
+    ],
+    "other_diabetes_medications": [
+      {
+        "CODE": "106892",
+        "DESCRIPTION": "insulin human  isophane 70 UNT/ML / Regular Insulin  Human 30 UNT/ML Injectable Suspension [Humulin]",
+        "n": 42284,
+        "patients": 232
+      },
+      {
+        "CODE": "860975",
+        "DESCRIPTION": "24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet",
+        "n": 28065,
+        "patients": 215
+      },
+      {
+        "CODE": "865098",
+        "DESCRIPTION": "Insulin Lispro 100 UNT/ML Injectable Solution [Humalog]",
+        "n": 73,
+        "patients": 1
+      },
+      {
+        "CODE": "897122",
+        "DESCRIPTION": "3 ML liraglutide 6 MG/ML Pen Injector",
+        "n": 54,
+        "patients": 2
+      },
+      {
+        "CODE": "1373463",
+        "DESCRIPTION": "canagliflozin 100 MG Oral Tablet",
+        "n": 1,
+        "patients": 1
+      }
+    ],
+    "research_answer_impact_check": [
+      {
+        "met_bad_order_rows": 0,
+        "met_post_death_rows": 1,
+        "hba1c_post_death_rows": 0,
+        "answer_excluding_post_death_hb": 66
+      }
+    ]
+  }
+}

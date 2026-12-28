@@ -1,0 +1,99 @@
+=== CLINVAULT PHASE 1 DATASET EXPLORATION ===
+Data directory: C:\Users\User\Documents\Projects\ClinVault\data\raw
+
+--- patients.csv ---
+Rows: 3,539 | Exact duplicates: 0
+Columns (25): ['Id', 'BIRTHDATE', 'DEATHDATE', 'SSN', 'DRIVERS', 'PASSPORT', 'PREFIX', 'FIRST', 'LAST', 'SUFFIX', 'MAIDEN', 'MARITAL', 'RACE', 'ETHNICITY', 'GENDER', 'BIRTHPLACE', 'ADDRESS', 'CITY', 'STATE', 'COUNTY', 'ZIP', 'LAT', 'LON', 'HEALTHCARE_EXPENSES', 'HEALTHCARE_COVERAGE']
+  Missing/blank counts:
+    - DEATHDATE: 2,000 (56.51%)
+    - DRIVERS: 55 (1.55%)
+    - PASSPORT: 104 (2.94%)
+    - PREFIX: 60 (1.70%)
+    - SUFFIX: 3,477 (98.25%)
+    - MAIDEN: 2,424 (68.49%)
+    - MARITAL: 292 (8.25%)
+    - ZIP: 1,660 (46.91%)
+  Date format profile for patients.BIRTHDATE:
+    - ISO_DATE: 3,539 (sample: 1957-04-07)
+  Date format profile for patients.DEATHDATE:
+    - NULL_OR_BLANK: 2,000 (sample: None)
+    - ISO_DATE: 1,539 (sample: 2015-04-09)
+
+--- conditions.csv ---
+Rows: 35,874 | Exact duplicates: 0
+Columns (6): ['START', 'STOP', 'PATIENT', 'ENCOUNTER', 'CODE', 'DESCRIPTION']
+  Missing/blank counts:
+    - STOP: 22,007 (61.35%)
+  Date format profile for conditions.START:
+    - ISO_DATE: 35,874 (sample: 1991-06-23)
+  Date format profile for conditions.STOP:
+    - NULL_OR_BLANK: 22,007 (sample: None)
+    - ISO_DATE: 13,867 (sample: 2011-09-15)
+
+--- medications.csv ---
+Rows: 371,210 | Exact duplicates: 0
+Columns (13): ['START', 'STOP', 'PATIENT', 'PAYER', 'ENCOUNTER', 'CODE', 'DESCRIPTION', 'BASE_COST', 'PAYER_COVERAGE', 'DISPENSES', 'TOTALCOST', 'REASONCODE', 'REASONDESCRIPTION']
+  Missing/blank counts:
+    - STOP: 11,819 (3.18%)
+    - REASONCODE: 83,270 (22.43%)
+    - REASONDESCRIPTION: 83,270 (22.43%)
+  Date format profile for medications.START:
+    - ISO_TS_Z: 371,210 (sample: 2020-06-15T14:40:01Z)
+  Date format profile for medications.STOP:
+    - ISO_TS_Z: 359,391 (sample: 2020-07-20T14:40:01Z)
+    - NULL_OR_BLANK: 11,819 (sample: None)
+
+--- observations.csv ---
+Rows: 1,480,409 | Exact duplicates: 1,249
+Columns (8): ['DATE', 'PATIENT', 'ENCOUNTER', 'CODE', 'DESCRIPTION', 'VALUE', 'UNITS', 'TYPE']
+  Missing/blank counts:
+    - ENCOUNTER: 69,531 (4.70%)
+    - UNITS: 51,831 (3.50%)
+  Date format profile for observations.DATE:
+    - ISO_TS_Z: 1,480,409 (sample: 2003-07-10T00:05:38Z)
+
+--- REFERENTIAL INTEGRITY & DUPLICATE PATIENT IDs ---
+patients.Id: total=3,539, distinct=3,539
+  Orphan conditions.PATIENT not in patients.Id: 0
+  Orphan medications.PATIENT not in patients.Id: 0
+  Orphan observations.PATIENT not in patients.Id: 0
+
+--- CONDITIONS: DIABETES / 44054006 ---
+  CODE='15777000' | DESC='Prediabetes' | rows=1,516 | distinct_patients=1,516
+  CODE='44054006' | DESC='Diabetes' | rows=382 | distinct_patients=382
+  CODE='127013003' | DESC='Diabetic renal disease (disorder)' | rows=234 | distinct_patients=234
+  CODE='368581000119106' | DESC='Neuropathy due to type 2 diabetes mellitus (disorder)' | rows=139 | distinct_patients=139
+  CODE='422034002' | DESC='Diabetic retinopathy associated with type II diabetes mellitus (disorder)' | rows=111 | distinct_patients=111
+  CODE='1551000119108' | DESC='Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (disorder)' | rows=66 | distinct_patients=66
+  CODE='90781000119102' | DESC='Microalbuminuria due to type 2 diabetes mellitus (disorder)' | rows=35 | distinct_patients=35
+  CODE='97331000119101' | DESC='Macular edema and retinopathy due to type 2 diabetes mellitus (disorder)' | rows=32 | distinct_patients=32
+  CODE='1501000119109' | DESC='Proliferative diabetic retinopathy due to type II diabetes mellitus (disorder)' | rows=25 | distinct_patients=25
+  CODE='427089005' | DESC='Diabetes from Cystic Fibrosis' | rows=1 | distinct_patients=1
+  CODE='157141000119108' | DESC='Proteinuria due to type 2 diabetes mellitus (disorder)' | rows=1 | distinct_patients=1
+  CODE='60951000119105' | DESC='Blindness due to type 2 diabetes mellitus (disorder)' | rows=1 | distinct_patients=1
+
+--- MEDICATIONS: METFORMIN & POSSIBLE BRANDS/COMBOS ---
+  CODE='860975' | DESC='24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet' | rows=28,065 | distinct_patients=215
+
+--- OBSERVATIONS: HbA1c / 4548-4 ---
+  CODE='4548-4' | DESC='Hemoglobin A1c/Hemoglobin.total in Blood' | UNITS='%' | TYPE='numeric' | rows=31,234 | numeric=31,234 | min=2.3 | max=9.6
+  4548-4 numeric quantiles [0%, 1%, 50%, 99%, 100%]: [2.3, 2.3, 5.4, 7.0, 9.6]
+
+--- TEMPORAL ANOMALY SCAN (RAW PARSED CALENDAR DATES) ---
+  conditions STOP < START: 0
+  medications STOP < START: 70
+  medications START < BIRTHDATE: 0
+  observations DATE < BIRTHDATE: 0
+  medications START > DEATHDATE: 141
+  observations DATE > DEATHDATE: 2,081
+  patients born on Feb 29 (leap day): 0
+
+--- RESEARCH QUESTION RAW BASELINE DIAGNOSTICS ---
+  Patients with any metformin row: 215
+    + SNOMED 44054006 (any date): 215
+    + age >= 18 exact at first metformin: 215
+    (Age formula mismatch: exact vs days/365.25): 0
+  RAW BASELINE QUALIFYING (post-day HbA1c > 5.7%): 66
+    Subset where diabetes recorded AFTER first metformin: 0
+    Excluded: HbA1c > 5.7% ONLY on same day as first metformin: 4
+    Excluded: post-day HbA1c == 5.7% exactly (no > 5.7%): 2
